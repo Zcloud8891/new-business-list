@@ -1,0 +1,257 @@
+{
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "built": "2026-12-02",
+ "source_rows": 3164,
+ "duplicates_merged": 1,
+ "towing_removed": 5,
+ "lane": {
+  "cities": [
+   [
+    "Eugene",
+    36
+   ],
+   [
+    "Springfield",
+    20
+   ],
+   [
+    "Pleasant Hill",
+    3
+   ],
+   [
+    "Florence",
+    3
+   ],
+   [
+    "Cottage Grove",
+    2
+   ],
+   [
+    "Dexter",
+    2
+   ],
+   [
+    "Coburg",
+    1
+   ],
+   [
+    "Veneta",
+    1
+   ],
+   [
+    "Oakridge",
+    1
+   ]
+  ],
+  "total": 69,
+  "cats": [
+   [
+    "Other / unclear",
+    33
+   ],
+   [
+    "Construction & trades",
+    6
+   ],
+   [
+    "Tech & media",
+    5
+   ],
+   [
+    "Retail & goods",
+    4
+   ],
+   [
+    "Health care",
+    4
+   ],
+   [
+    "Home & yard services",
+    4
+   ],
+   [
+    "Nonprofit, church & community",
+    3
+   ],
+   [
+    "Auto & transport",
+    3
+   ],
+   [
+    "Consulting & professional",
+    2
+   ],
+   [
+    "Food & drink",
+    2
+   ],
+   [
+    "Real estate & property",
+    2
+   ],
+   [
+    "Beauty & wellness",
+    1
+   ]
+  ],
+  "flags": {
+   "out_of_state": 0,
+   "agent_address_as_main": 0,
+   "holding_like": 2,
+   "storefront_likely": 6
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    46
+   ],
+   [
+    "Assumed Business Name",
+    21
+   ],
+   [
+    "Foreign Business Corporation",
+    1
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    1
+   ]
+  ],
+  "sample": [
+   {
+    "name": "MILLS INTERNATIONAL AUTOMOTIVE LLC",
+    "cat": "Auto & transport"
+   },
+   {
+    "name": "FRANKLIN STORE LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "ROSEBUD MENTAL HEALTH LLC",
+    "cat": "Health care"
+   },
+   {
+    "name": "OPS CONSTRUCTION LLC",
+    "cat": "Construction & trades"
+   },
+   {
+    "name": "FRIENDLY AREA NEIGHBORS",
+    "cat": "Nonprofit, church & community"
+   }
+  ]
+ },
+ "oregon": {
+  "or_address": 1012,
+  "total": 1145,
+  "cats": [
+   [
+    "Other / unclear",
+    590
+   ],
+   [
+    "Consulting & professional",
+    116
+   ],
+   [
+    "Real estate & property",
+    69
+   ],
+   [
+    "Tech & media",
+    69
+   ],
+   [
+    "Construction & trades",
+    59
+   ],
+   [
+    "Health care",
+    52
+   ],
+   [
+    "Auto & transport",
+    40
+   ],
+   [
+    "Home & yard services",
+    39
+   ],
+   [
+    "Retail & goods",
+    35
+   ],
+   [
+    "Nonprofit, church & community",
+    25
+   ],
+   [
+    "Beauty & wellness",
+    24
+   ],
+   [
+    "Food & drink",
+    20
+   ],
+   [
+    "Education & childcare",
+    7
+   ]
+  ],
+  "flags": {
+   "out_of_state": 133,
+   "agent_address_as_main": 102,
+   "holding_like": 78,
+   "storefront_likely": 44
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    696
+   ],
+   [
+    "Assumed Business Name",
+    261
+   ],
+   [
+    "Foreign Limited Liability Company",
+    76
+   ],
+   [
+    "Foreign Business Corporation",
+    49
+   ],
+   [
+    "Domestic Business Corporation",
+    28
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    27
+   ]
+  ],
+  "sample": [
+   {
+    "name": "RENEW CARE CLINIC INCORPORATED",
+    "cat": "Health care"
+   },
+   {
+    "name": "WOLF CREEK COUNTRY STORE, LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "MILLS INTERNATIONAL AUTOMOTIVE LLC",
+    "cat": "Auto & transport"
+   },
+   {
+    "name": "THE SPA THEORY LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "SEENAA ETHIOPIAN RESTAURANT LLC",
+    "cat": "Food & drink"
+   }
+  ]
+ }
+}
