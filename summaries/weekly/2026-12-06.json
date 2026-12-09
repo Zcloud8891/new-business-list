@@ -1,0 +1,277 @@
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "built": "2026-12-09",
+ "source_rows": 5309,
+ "duplicates_merged": 2,
+ "towing_removed": 5,
+ "lane": {
+  "cities": [
+   [
+    "Eugene",
+    75
+   ],
+   [
+    "Springfield",
+    19
+   ],
+   [
+    "Cottage Grove",
+    7
+   ],
+   [
+    "Florence",
+    4
+   ],
+   [
+    "Creswell",
+    3
+   ],
+   [
+    "Junction City",
+    3
+   ],
+   [
+    "Coburg",
+    3
+   ],
+   [
+    "Oakridge",
+    2
+   ],
+   [
+    "Veneta",
+    2
+   ],
+   [
+    "Pleasant Hill",
+    2
+   ],
+   [
+    "Cheshire",
+    1
+   ],
+   [
+    "Mapleton",
+    1
+   ],
+   [
+    "Dexter",
+    1
+   ],
+   [
+    "Vida",
+    1
+   ]
+  ],
+  "total": 124,
+  "cats": [
+   [
+    "Other / unclear",
+    60
+   ],
+   [
+    "Real estate & property",
+    11
+   ],
+   [
+    "Consulting & professional",
+    11
+   ],
+   [
+    "Tech & media",
+    9
+   ],
+   [
+    "Construction & trades",
+    8
+   ],
+   [
+    "Home & yard services",
+    6
+   ],
+   [
+    "Auto & transport",
+    4
+   ],
+   [
+    "Beauty & wellness",
+    4
+   ],
+   [
+    "Retail & goods",
+    3
+   ],
+   [
+    "Food & drink",
+    3
+   ],
+   [
+    "Health care",
+    2
+   ],
+   [
+    "Nonprofit, church & community",
+    2
+   ],
+   [
+    "Education & childcare",
+    1
+   ]
+  ],
+  "flags": {
+   "out_of_state": 0,
+   "agent_address_as_main": 0,
+   "holding_like": 10,
+   "storefront_likely": 9
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    88
+   ],
+   [
+    "Assumed Business Name",
+    34
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    2
+   ]
+  ],
+  "sample": [
+   {
+    "name": "LANE MERCANTILE LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "SPEEDY AUTO REPAIR LLC",
+    "cat": "Auto & transport"
+   },
+   {
+    "name": "VELORA FITNESS COLLECTIVE LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "805 COFFEE LLC",
+    "cat": "Food & drink"
+   },
+   {
+    "name": "GNOME CRAFT PUBLISHING L.L.C.",
+    "cat": "Tech & media"
+   }
+  ]
+ },
+ "oregon": {
+  "or_address": 1666,
+  "total": 1925,
+  "cats": [
+   [
+    "Other / unclear",
+    1014
+   ],
+   [
+    "Consulting & professional",
+    235
+   ],
+   [
+    "Tech & media",
+    110
+   ],
+   [
+    "Real estate & property",
+    106
+   ],
+   [
+    "Construction & trades",
+    93
+   ],
+   [
+    "Retail & goods",
+    69
+   ],
+   [
+    "Health care",
+    68
+   ],
+   [
+    "Beauty & wellness",
+    51
+   ],
+   [
+    "Auto & transport",
+    51
+   ],
+   [
+    "Nonprofit, church & community",
+    45
+   ],
+   [
+    "Home & yard services",
+    36
+   ],
+   [
+    "Food & drink",
+    33
+   ],
+   [
+    "Education & childcare",
+    14
+   ]
+  ],
+  "flags": {
+   "out_of_state": 257,
+   "agent_address_as_main": 135,
+   "holding_like": 114,
+   "storefront_likely": 65
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    1154
+   ],
+   [
+    "Assumed Business Name",
+    435
+   ],
+   [
+    "Foreign Limited Liability Company",
+    135
+   ],
+   [
+    "Foreign Business Corporation",
+    82
+   ],
+   [
+    "Domestic Business Corporation",
+    54
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    43
+   ]
+  ],
+  "sample": [
+   {
+    "name": "DEMIGOD NAIL TECHNOLOGY LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "KLAMATH FAMILY PHARMACY LLC",
+    "cat": "Health care"
+   },
+   {
+    "name": "STRAWBERRY MOUNTAIN DELIGHTS BAKERY LLC",
+    "cat": "Food & drink"
+   },
+   {
+    "name": "MANSUR MOTORS COLLISION CENTER INC",
+    "cat": "Auto & transport"
+   },
+   {
+    "name": "LANE MERCANTILE LLC",
+    "cat": "Retail & goods"
+   }
+  ]
+ }
+}
