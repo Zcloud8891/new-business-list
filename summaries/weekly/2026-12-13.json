@@ -1,0 +1,257 @@
+{
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "built": "2026-12-16",
+ "source_rows": 4617,
+ "duplicates_merged": 2,
+ "towing_removed": 2,
+ "lane": {
+  "cities": [
+   [
+    "Eugene",
+    57
+   ],
+   [
+    "Springfield",
+    26
+   ],
+   [
+    "Cottage Grove",
+    6
+   ],
+   [
+    "Junction City",
+    4
+   ],
+   [
+    "Creswell",
+    4
+   ],
+   [
+    "Florence",
+    2
+   ],
+   [
+    "Deadwood",
+    1
+   ],
+   [
+    "Marcola",
+    1
+   ],
+   [
+    "Leaburg",
+    1
+   ]
+  ],
+  "total": 102,
+  "cats": [
+   [
+    "Other / unclear",
+    52
+   ],
+   [
+    "Construction & trades",
+    9
+   ],
+   [
+    "Tech & media",
+    9
+   ],
+   [
+    "Real estate & property",
+    7
+   ],
+   [
+    "Health care",
+    7
+   ],
+   [
+    "Consulting & professional",
+    5
+   ],
+   [
+    "Retail & goods",
+    4
+   ],
+   [
+    "Food & drink",
+    4
+   ],
+   [
+    "Auto & transport",
+    2
+   ],
+   [
+    "Beauty & wellness",
+    1
+   ],
+   [
+    "Nonprofit, church & community",
+    1
+   ],
+   [
+    "Home & yard services",
+    1
+   ]
+  ],
+  "flags": {
+   "out_of_state": 0,
+   "agent_address_as_main": 9,
+   "holding_like": 8,
+   "storefront_likely": 12
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    68
+   ],
+   [
+    "Assumed Business Name",
+    32
+   ],
+   [
+    "Domestic Business Corporation",
+    1
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    1
+   ]
+  ],
+  "sample": [
+   {
+    "name": "THE COTTAGE EQUINE BOUTIQUE LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "KOFFLER BOOKKEEPING, LLC",
+    "cat": "Consulting & professional"
+   },
+   {
+    "name": "SPARC'D: STANDARDS ALLIANCE FOR PARALEGAL READINESS & CERTIFICATION, INC",
+    "cat": "Nonprofit, church & community"
+   },
+   {
+    "name": "NARROW GATE GAMES LLC",
+    "cat": "Tech & media"
+   },
+   {
+    "name": "RC TRANSPORT NON-EMERGENCY MEDICAL TRANSPORTATION LLC",
+    "cat": "Health care"
+   }
+  ]
+ },
+ "oregon": {
+  "or_address": 1433,
+  "total": 1680,
+  "cats": [
+   [
+    "Other / unclear",
+    875
+   ],
+   [
+    "Consulting & professional",
+    223
+   ],
+   [
+    "Real estate & property",
+    97
+   ],
+   [
+    "Tech & media",
+    90
+   ],
+   [
+    "Construction & trades",
+    74
+   ],
+   [
+    "Health care",
+    65
+   ],
+   [
+    "Retail & goods",
+    53
+   ],
+   [
+    "Auto & transport",
+    47
+   ],
+   [
+    "Nonprofit, church & community",
+    43
+   ],
+   [
+    "Beauty & wellness",
+    40
+   ],
+   [
+    "Home & yard services",
+    36
+   ],
+   [
+    "Food & drink",
+    29
+   ],
+   [
+    "Education & childcare",
+    8
+   ]
+  ],
+  "flags": {
+   "out_of_state": 247,
+   "agent_address_as_main": 141,
+   "holding_like": 116,
+   "storefront_likely": 59
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    983
+   ],
+   [
+    "Assumed Business Name",
+    402
+   ],
+   [
+    "Foreign Limited Liability Company",
+    135
+   ],
+   [
+    "Foreign Business Corporation",
+    71
+   ],
+   [
+    "Domestic Business Corporation",
+    38
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    29
+   ]
+  ],
+  "sample": [
+   {
+    "name": "KT HEALTH AND FITNESS LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "GREASE & GRIT AUTO REPAIR LLC",
+    "cat": "Auto & transport"
+   },
+   {
+    "name": "WILSON SHOP LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "MISS KAYS CURIOUS CRITTERS CHILDCARE LLC",
+    "cat": "Education & childcare"
+   },
+   {
+    "name": "BARBECUE BARN LLC",
+    "cat": "Food & drink"
+   }
+  ]
+ }
+}
