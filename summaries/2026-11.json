@@ -1,0 +1,2135 @@
+{
+ "month": "2026-11",
+ "built": "2026-12-22",
+ "first_date": "2026-11-02",
+ "last_date": "2026-11-30",
+ "towing_removed_statewide": 17,
+ "oregon": {
+  "total": 6822,
+  "or_address": 5952,
+  "out_of_state": 870,
+  "cities": [
+   [
+    "Portland",
+    1678
+   ],
+   [
+    "Bend",
+    341
+   ],
+   [
+    "Eugene",
+    269
+   ],
+   [
+    "Salem",
+    253
+   ],
+   [
+    "Beaverton",
+    198
+   ],
+   [
+    "Hillsboro",
+    176
+   ],
+   [
+    "Medford",
+    123
+   ],
+   [
+    "Lake Oswego",
+    105
+   ],
+   [
+    "Gresham",
+    92
+   ],
+   [
+    "Grants Pass",
+    86
+   ],
+   [
+    "Oregon City",
+    85
+   ],
+   [
+    "Redmond",
+    84
+   ],
+   [
+    "Springfield",
+    82
+   ],
+   [
+    "Albany",
+    75
+   ],
+   [
+    "Tigard",
+    67
+   ],
+   [
+    "Roseburg",
+    65
+   ],
+   [
+    "Corvallis",
+    55
+   ],
+   [
+    "Happy Valley",
+    53
+   ],
+   [
+    "Ashland",
+    52
+   ],
+   [
+    "Milwaukie",
+    51
+   ],
+   [
+    "Klamath Falls",
+    51
+   ],
+   [
+    "Mcminnville",
+    44
+   ],
+   [
+    "West Linn",
+    42
+   ],
+   [
+    "Central Point",
+    40
+   ],
+   [
+    "Keizer",
+    39
+   ]
+  ],
+  "cats": [
+   [
+    "Other / unclear",
+    3561
+   ],
+   [
+    "Consulting & professional",
+    763
+   ],
+   [
+    "Tech & media",
+    395
+   ],
+   [
+    "Real estate & property",
+    393
+   ],
+   [
+    "Construction & trades",
+    348
+   ],
+   [
+    "Health care",
+    260
+   ],
+   [
+    "Retail & goods",
+    224
+   ],
+   [
+    "Auto & transport",
+    195
+   ],
+   [
+    "Home & yard services",
+    184
+   ],
+   [
+    "Beauty & wellness",
+    179
+   ],
+   [
+    "Nonprofit, church & community",
+    176
+   ],
+   [
+    "Food & drink",
+    106
+   ],
+   [
+    "Education & childcare",
+    38
+   ]
+  ],
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    4165
+   ],
+   [
+    "Assumed Business Name",
+    1562
+   ],
+   [
+    "Foreign Limited Liability Company",
+    451
+   ],
+   [
+    "Foreign Business Corporation",
+    276
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    174
+   ],
+   [
+    "Domestic Business Corporation",
+    153
+   ],
+   [
+    "Foreign Nonprofit Corporation",
+    12
+   ],
+   [
+    "Foreign Professional Corporation",
+    11
+   ]
+  ],
+  "sample": [
+   {
+    "name": "THE COMMONWELL APARTMENTS",
+    "type": "Assumed Business Name",
+    "date": "2026-11-30",
+    "city": "Tualatin",
+    "state": "OR",
+    "cat": "Real estate & property",
+    "owner": "C. C. G.",
+    "has_street": true
+   },
+   {
+    "name": "URBAN VENDING EXPRESS LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Silverton",
+    "state": "OR",
+    "cat": "Auto & transport",
+    "owner": "M. K. P.",
+    "has_street": true
+   },
+   {
+    "name": "VIBE SOCIETY LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Lake Oswego",
+    "state": "OR",
+    "cat": "Nonprofit, church & community",
+    "owner": "C. M.",
+    "has_street": true
+   },
+   {
+    "name": "VICTORIA TRAINING LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Beaverton",
+    "state": "OR",
+    "cat": "Beauty & wellness",
+    "owner": "A. V. A.",
+    "has_street": true
+   },
+   {
+    "name": "VICTORY ROOFING AND CONSTRUCTION LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Hood River",
+    "state": "OR",
+    "cat": "Construction & trades",
+    "owner": "M. A. G.",
+    "has_street": true
+   },
+   {
+    "name": "WE DON'T BREAK STUFF MOVING",
+    "type": "Assumed Business Name",
+    "date": "2026-11-30",
+    "city": "Keizer",
+    "state": "OR",
+    "cat": "Home & yard services",
+    "owner": "S. P.",
+    "has_street": true
+   },
+   {
+    "name": "WILD FLOWER & GREEN LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Seaside",
+    "state": "OR",
+    "cat": "Retail & goods",
+    "owner": "H. M.",
+    "has_street": true
+   },
+   {
+    "name": "WILDFLOWER COUNSELING SERVICES LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Dallas",
+    "state": "OR",
+    "cat": "Health care",
+    "owner": "A. F.",
+    "has_street": true
+   },
+   {
+    "name": "WILKELEEN SOLUTIONS LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Portland",
+    "state": "OR",
+    "cat": "Consulting & professional",
+    "owner": "K. O. O.",
+    "has_street": true
+   },
+   {
+    "name": "ZED PRODUCTIONS LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Beaverton",
+    "state": "OR",
+    "cat": "Tech & media",
+    "owner": "L. S.",
+    "has_street": true
+   }
+  ]
+ },
+ "lane": {
+  "total": 460,
+  "cities": [
+   [
+    "Eugene",
+    269
+   ],
+   [
+    "Springfield",
+    82
+   ],
+   [
+    "Florence",
+    17
+   ],
+   [
+    "Creswell",
+    16
+   ],
+   [
+    "Junction City",
+    13
+   ],
+   [
+    "Cottage Grove",
+    12
+   ],
+   [
+    "Veneta",
+    7
+   ],
+   [
+    "Cheshire",
+    6
+   ],
+   [
+    "Oakridge",
+    5
+   ],
+   [
+    "Pleasant Hill",
+    5
+   ],
+   [
+    "Westlake",
+    4
+   ],
+   [
+    "Coburg",
+    4
+   ],
+   [
+    "Marcola",
+    3
+   ],
+   [
+    "Vida",
+    3
+   ],
+   [
+    "Blue River",
+    2
+   ],
+   [
+    "Jasper",
+    2
+   ],
+   [
+    "Swisshome",
+    2
+   ],
+   [
+    "Mapleton",
+    2
+   ],
+   [
+    "Fall Creek",
+    2
+   ],
+   [
+    "Dexter",
+    2
+   ],
+   [
+    "Elmira",
+    1
+   ],
+   [
+    "Dorena",
+    1
+   ]
+  ],
+  "cats": [
+   [
+    "Other / unclear",
+    242
+   ],
+   [
+    "Consulting & professional",
+    35
+   ],
+   [
+    "Real estate & property",
+    28
+   ],
+   [
+    "Construction & trades",
+    24
+   ],
+   [
+    "Tech & media",
+    22
+   ],
+   [
+    "Retail & goods",
+    19
+   ],
+   [
+    "Home & yard services",
+    18
+   ],
+   [
+    "Health care",
+    17
+   ],
+   [
+    "Beauty & wellness",
+    14
+   ],
+   [
+    "Nonprofit, church & community",
+    14
+   ],
+   [
+    "Food & drink",
+    13
+   ],
+   [
+    "Auto & transport",
+    12
+   ],
+   [
+    "Education & childcare",
+    2
+   ]
+  ],
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    294
+   ],
+   [
+    "Assumed Business Name",
+    139
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    10
+   ],
+   [
+    "Domestic Business Corporation",
+    9
+   ],
+   [
+    "Domestic Professional Corporation",
+    3
+   ],
+   [
+    "Foreign Limited Liability Company",
+    2
+   ],
+   [
+    "Foreign Business Corporation",
+    2
+   ],
+   [
+    "Cooperative",
+    1
+   ]
+  ],
+  "with_people": 458,
+  "principal": 449,
+  "sample": [
+   {
+    "name": "ALIVE THERAPEUTIC SERVICES LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Eugene",
+    "state": "OR",
+    "cat": "Health care",
+    "owner": "E. F.",
+    "has_street": true
+   },
+   {
+    "name": "CASCADE PROPERTIES LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Oakridge",
+    "state": "OR",
+    "cat": "Real estate & property",
+    "owner": "L. R.",
+    "has_street": true
+   },
+   {
+    "name": "LANE MERCANTILE LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Junction City",
+    "state": "OR",
+    "cat": "Retail & goods",
+    "owner": "A. L.",
+    "has_street": true
+   },
+   {
+    "name": "LITTLE BEAR CHILDCARE - SPRINGFIELD",
+    "type": "Assumed Business Name",
+    "date": "2026-11-30",
+    "city": "Springfield",
+    "state": "OR",
+    "cat": "Education & childcare",
+    "owner": "M. M. L.",
+    "has_street": true
+   },
+   {
+    "name": "MCKENZIE RIVER CLEANING LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Eugene",
+    "state": "OR",
+    "cat": "Home & yard services",
+    "owner": "M. J. H.",
+    "has_street": true
+   },
+   {
+    "name": "MJWEINSTEIN CONSULTING LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Springfield",
+    "state": "OR",
+    "cat": "Consulting & professional",
+    "owner": "M. J. W.",
+    "has_street": true
+   },
+   {
+    "name": "OREGON DECK & FENCING",
+    "type": "Assumed Business Name",
+    "date": "2026-11-30",
+    "city": "Springfield",
+    "state": "OR",
+    "cat": "Construction & trades",
+    "owner": "C. B. S.",
+    "has_street": true
+   },
+   {
+    "name": "PERKINS IT, LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Eugene",
+    "state": "OR",
+    "cat": "Tech & media",
+    "owner": "C. P. J.",
+    "has_street": true
+   },
+   {
+    "name": "SPEEDY AUTO REPAIR LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Eugene",
+    "state": "OR",
+    "cat": "Auto & transport",
+    "owner": "J. A. B.",
+    "has_street": true
+   },
+   {
+    "name": "VELORA FITNESS COLLECTIVE LLC",
+    "type": "Domestic Limited Liability Company",
+    "date": "2026-11-30",
+    "city": "Eugene",
+    "state": "OR",
+    "cat": "Beauty & wellness",
+    "owner": "C. M. O.",
+    "has_street": true
+   }
+  ]
+ },
+ "city": {
+  "Eugene": {
+   "total": 269,
+   "cats": [
+    [
+     "Other / unclear",
+     146
+    ],
+    [
+     "Real estate & property",
+     23
+    ],
+    [
+     "Consulting & professional",
+     16
+    ],
+    [
+     "Tech & media",
+     16
+    ],
+    [
+     "Construction & trades",
+     11
+    ],
+    [
+     "Retail & goods",
+     10
+    ],
+    [
+     "Food & drink",
+     10
+    ],
+    [
+     "Health care",
+     8
+    ],
+    [
+     "Beauty & wellness",
+     7
+    ],
+    [
+     "Auto & transport",
+     7
+    ],
+    [
+     "Nonprofit, church & community",
+     7
+    ],
+    [
+     "Home & yard services",
+     7
+    ],
+    [
+     "Education & childcare",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     168
+    ],
+    [
+     "Assumed Business Name",
+     84
+    ],
+    [
+     "Domestic Nonprofit Corporation",
+     8
+    ],
+    [
+     "Domestic Business Corporation",
+     5
+    ],
+    [
+     "Foreign Business Corporation",
+     2
+    ],
+    [
+     "Domestic Professional Corporation",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "FRIENDLY AREA NEIGHBORS",
+     "type": "Domestic Nonprofit Corporation",
+     "date": "2026-11-23",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Nonprofit, church & community",
+     "owner": "D. T.",
+     "has_street": true
+    },
+    {
+     "name": "FOOD BY TRAVIS",
+     "type": "Assumed Business Name",
+     "date": "2026-11-24",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Food & drink",
+     "owner": "T. R. P.",
+     "has_street": true
+    },
+    {
+     "name": "RJR FAMILY PROPERTIES, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-25",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Real estate & property",
+     "owner": "R. R. A.",
+     "has_street": true
+    },
+    {
+     "name": "ALIVE THERAPEUTIC SERVICES LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Health care",
+     "owner": "E. F.",
+     "has_street": true
+    },
+    {
+     "name": "GREEN ISLAND GOVERNANCE ADVISORS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "B. L.",
+     "has_street": true
+    },
+    {
+     "name": "LDTJ CONSTRUCTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "D. R. T.",
+     "has_street": true
+    },
+    {
+     "name": "MCKENZIE RIVER CLEANING LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "M. J. H.",
+     "has_street": true
+    },
+    {
+     "name": "PERKINS IT, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Tech & media",
+     "owner": "C. P. J.",
+     "has_street": true
+    },
+    {
+     "name": "SPEEDY AUTO REPAIR LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Auto & transport",
+     "owner": "J. A. B.",
+     "has_street": true
+    },
+    {
+     "name": "VELORA FITNESS COLLECTIVE LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Eugene",
+     "state": "OR",
+     "cat": "Beauty & wellness",
+     "owner": "C. M. O.",
+     "has_street": true
+    }
+   ]
+  },
+  "Springfield": {
+   "total": 82,
+   "cats": [
+    [
+     "Other / unclear",
+     39
+    ],
+    [
+     "Consulting & professional",
+     10
+    ],
+    [
+     "Construction & trades",
+     5
+    ],
+    [
+     "Home & yard services",
+     5
+    ],
+    [
+     "Health care",
+     5
+    ],
+    [
+     "Nonprofit, church & community",
+     4
+    ],
+    [
+     "Real estate & property",
+     3
+    ],
+    [
+     "Beauty & wellness",
+     2
+    ],
+    [
+     "Tech & media",
+     2
+    ],
+    [
+     "Auto & transport",
+     2
+    ],
+    [
+     "Food & drink",
+     2
+    ],
+    [
+     "Retail & goods",
+     2
+    ],
+    [
+     "Education & childcare",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     56
+    ],
+    [
+     "Assumed Business Name",
+     21
+    ],
+    [
+     "Foreign Limited Liability Company",
+     2
+    ],
+    [
+     "Domestic Professional Corporation",
+     2
+    ],
+    [
+     "Domestic Business Corporation",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "LOTUS LASER STUDIO LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-16",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Tech & media",
+     "owner": "K. R. L.",
+     "has_street": true
+    },
+    {
+     "name": "ROSEBUD MENTAL HEALTH LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Health care",
+     "owner": "C. P.",
+     "has_street": true
+    },
+    {
+     "name": "TWO GUYS AUTOMOTIVE REPAIR",
+     "type": "Assumed Business Name",
+     "date": "2026-11-23",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Auto & transport",
+     "owner": "M. G. B.",
+     "has_street": true
+    },
+    {
+     "name": "RAINBOW GROVE FARM LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-24",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "K. S. V.",
+     "has_street": true
+    },
+    {
+     "name": "OLD GARDEN SEED CO.",
+     "type": "Assumed Business Name",
+     "date": "2026-11-25",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "S. E. H.",
+     "has_street": true
+    },
+    {
+     "name": "RIVER RUNNER TRACK CLUB LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-25",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Nonprofit, church & community",
+     "owner": "M. A. B.",
+     "has_street": true
+    },
+    {
+     "name": "RRR INVESTMENTS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-25",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Real estate & property",
+     "owner": "R. O.",
+     "has_street": true
+    },
+    {
+     "name": "LITTLE BEAR CHILDCARE - SPRINGFIELD",
+     "type": "Assumed Business Name",
+     "date": "2026-11-30",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Education & childcare",
+     "owner": "M. M. L.",
+     "has_street": true
+    },
+    {
+     "name": "MJWEINSTEIN CONSULTING LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "M. J. W.",
+     "has_street": true
+    },
+    {
+     "name": "OREGON DECK & FENCING",
+     "type": "Assumed Business Name",
+     "date": "2026-11-30",
+     "city": "Springfield",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "C. B. S.",
+     "has_street": true
+    }
+   ]
+  },
+  "Florence": {
+   "total": 17,
+   "cats": [
+    [
+     "Other / unclear",
+     9
+    ],
+    [
+     "Consulting & professional",
+     2
+    ],
+    [
+     "Construction & trades",
+     2
+    ],
+    [
+     "Home & yard services",
+     1
+    ],
+    [
+     "Tech & media",
+     1
+    ],
+    [
+     "Health care",
+     1
+    ],
+    [
+     "Nonprofit, church & community",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     10
+    ],
+    [
+     "Assumed Business Name",
+     5
+    ],
+    [
+     "Domestic Business Corporation",
+     2
+    ]
+   ],
+   "sample": [
+    {
+     "name": "JIREH HR CONSULTING LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-02",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "M. S.",
+     "has_street": true
+    },
+    {
+     "name": "TRIDENT LANDSCAPING AND YARD MAINTENANCE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-04",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "T. H. M.",
+     "has_street": true
+    },
+    {
+     "name": "360 MAINTENANCE AND HOME CARE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-10",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Health care",
+     "owner": "A. M. P.",
+     "has_street": true
+    },
+    {
+     "name": "JACK RABBIT MUSIC",
+     "type": "Assumed Business Name",
+     "date": "2026-11-10",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Tech & media",
+     "owner": "J. H.",
+     "has_street": true
+    },
+    {
+     "name": "WHAT'CHA NEED CONSTRUCTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-13",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "D. N.",
+     "has_street": true
+    },
+    {
+     "name": "DOROUGH INSURANCE AND FINANCIAL SERVICES INC.",
+     "type": "Domestic Business Corporation",
+     "date": "2026-11-16",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "M. D.",
+     "has_street": true
+    },
+    {
+     "name": "ESSENE CHURCH OF JESUS CHRIST",
+     "type": "Assumed Business Name",
+     "date": "2026-11-18",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Nonprofit, church & community",
+     "owner": "C. O. T.",
+     "has_street": true
+    },
+    {
+     "name": "OPS CONSTRUCTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "N. B. B.",
+     "has_street": true
+    },
+    {
+     "name": "PACIFIC COAST RETREATS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "C. M.",
+     "has_street": true
+    },
+    {
+     "name": "THE COASTAL COLLECTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Florence",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "C. M.",
+     "has_street": true
+    }
+   ]
+  },
+  "Creswell": {
+   "total": 16,
+   "cats": [
+    [
+     "Other / unclear",
+     7
+    ],
+    [
+     "Consulting & professional",
+     4
+    ],
+    [
+     "Construction & trades",
+     2
+    ],
+    [
+     "Home & yard services",
+     1
+    ],
+    [
+     "Retail & goods",
+     1
+    ],
+    [
+     "Real estate & property",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     11
+    ],
+    [
+     "Assumed Business Name",
+     5
+    ]
+   ],
+   "sample": [
+    {
+     "name": "COOKE CONSTRUCTION",
+     "type": "Assumed Business Name",
+     "date": "2026-11-04",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "J. C. C.",
+     "has_street": true
+    },
+    {
+     "name": "SAVAGE JUNK SOLUTIONS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-09",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "W. M. G.",
+     "has_street": true
+    },
+    {
+     "name": "MACK MANAGEMENT LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "K. O. M.",
+     "has_street": true
+    },
+    {
+     "name": "MJG CONSULTING",
+     "type": "Assumed Business Name",
+     "date": "2026-11-12",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "M. C. L.",
+     "has_street": true
+    },
+    {
+     "name": "CITY ON A HILL FARM",
+     "type": "Assumed Business Name",
+     "date": "2026-11-17",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "C. A. L.",
+     "has_street": true
+    },
+    {
+     "name": "MJG CONSULTING LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-17",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "M. G.",
+     "has_street": true
+    },
+    {
+     "name": "KACHINA CONSTRUCTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-19",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "J. B. J.",
+     "has_street": true
+    },
+    {
+     "name": "KS NEEDFUL THINGS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-20",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "K. A. T.",
+     "has_street": true
+    },
+    {
+     "name": "BRIGHT HOLDINGS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Real estate & property",
+     "owner": "X. E. H.",
+     "has_street": true
+    },
+    {
+     "name": "HAVENS WOVEN",
+     "type": "Assumed Business Name",
+     "date": "2026-11-30",
+     "city": "Creswell",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "J. R. H.",
+     "has_street": true
+    }
+   ]
+  },
+  "Junction City": {
+   "total": 13,
+   "cats": [
+    [
+     "Other / unclear",
+     8
+    ],
+    [
+     "Health care",
+     1
+    ],
+    [
+     "Nonprofit, church & community",
+     1
+    ],
+    [
+     "Construction & trades",
+     1
+    ],
+    [
+     "Home & yard services",
+     1
+    ],
+    [
+     "Retail & goods",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     9
+    ],
+    [
+     "Assumed Business Name",
+     3
+    ],
+    [
+     "Domestic Nonprofit Corporation",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "RIVER VALLEY CHIROPRACTIC LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-02",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Health care",
+     "owner": "M. D. H.",
+     "has_street": true
+    },
+    {
+     "name": "FRANKLIN CHRISTIAN CHURCH OF CHRIST",
+     "type": "Domestic Nonprofit Corporation",
+     "date": "2026-11-05",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Nonprofit, church & community",
+     "owner": "V. S. C.",
+     "has_street": true
+    },
+    {
+     "name": "EVERGREEN & HEARTH",
+     "type": "Assumed Business Name",
+     "date": "2026-11-12",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "M. L. B.",
+     "has_street": true
+    },
+    {
+     "name": "KARVER WOODCRAFT LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "S. W.",
+     "has_street": true
+    },
+    {
+     "name": "HOME INSULATION CO., INC.",
+     "type": "Assumed Business Name",
+     "date": "2026-11-13",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "K. C. S.",
+     "has_street": true
+    },
+    {
+     "name": "CASCADIA LITIGATION SUPPORT, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-16",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "M. S.",
+     "has_street": true
+    },
+    {
+     "name": "DRYERREPAIR&INSTALLATION",
+     "type": "Assumed Business Name",
+     "date": "2026-11-18",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "C. S.",
+     "has_street": true
+    },
+    {
+     "name": "EVERCLEAN PREMIER CLEANING SOLUTIONS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-20",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "J. D.",
+     "has_street": true
+    },
+    {
+     "name": "LAKE CREEK STEPS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-20",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "M. R. F.",
+     "has_street": true
+    },
+    {
+     "name": "LANE MERCANTILE LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Junction City",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "A. L.",
+     "has_street": true
+    }
+   ]
+  },
+  "Cottage Grove": {
+   "total": 12,
+   "cats": [
+    [
+     "Other / unclear",
+     7
+    ],
+    [
+     "Beauty & wellness",
+     2
+    ],
+    [
+     "Construction & trades",
+     1
+    ],
+    [
+     "Retail & goods",
+     1
+    ],
+    [
+     "Food & drink",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     8
+    ],
+    [
+     "Assumed Business Name",
+     4
+    ]
+   ],
+   "sample": [
+    {
+     "name": "SACRED SPACE MASSAGE AND ENERGY WORK LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-04",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Beauty & wellness",
+     "owner": "A. F. K.",
+     "has_street": true
+    },
+    {
+     "name": "H HOLMES CONSTRUCTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-05",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "H. H.",
+     "has_street": true
+    },
+    {
+     "name": "REALTIME DYNAMICS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-05",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "P. A. B.",
+     "has_street": true
+    },
+    {
+     "name": "NATURAL BEAUTY LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-10",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Beauty & wellness",
+     "owner": "C. E. C.",
+     "has_street": true
+    },
+    {
+     "name": "RAINBOW GROVE LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "R. G.",
+     "has_street": true
+    },
+    {
+     "name": "STEADFEED",
+     "type": "Assumed Business Name",
+     "date": "2026-11-12",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "D. A. R.",
+     "has_street": true
+    },
+    {
+     "name": "HABIDOR",
+     "type": "Assumed Business Name",
+     "date": "2026-11-18",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "E. C. N.",
+     "has_street": true
+    },
+    {
+     "name": "VOLT2U LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-18",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "J. L. K.",
+     "has_street": true
+    },
+    {
+     "name": "BRING ALL THE GOODS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "L. H.",
+     "has_street": true
+    },
+    {
+     "name": "KITSUNEBI KITCHEN LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Cottage Grove",
+     "state": "OR",
+     "cat": "Food & drink",
+     "owner": "G. E.",
+     "has_street": true
+    }
+   ]
+  },
+  "Veneta": {
+   "total": 7,
+   "cats": [
+    [
+     "Other / unclear",
+     2
+    ],
+    [
+     "Retail & goods",
+     1
+    ],
+    [
+     "Consulting & professional",
+     1
+    ],
+    [
+     "Construction & trades",
+     1
+    ],
+    [
+     "Beauty & wellness",
+     1
+    ],
+    [
+     "Auto & transport",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     5
+    ],
+    [
+     "Assumed Business Name",
+     2
+    ]
+   ],
+   "sample": [
+    {
+     "name": "GHOSTBEE APPAREL",
+     "type": "Assumed Business Name",
+     "date": "2026-11-02",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "G. L.",
+     "has_street": true
+    },
+    {
+     "name": "OPEN DOOR INSURANCE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-02",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "C. D. I.",
+     "has_street": true
+    },
+    {
+     "name": "ASHBOURNE CONSTRUCTION LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-09",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Construction & trades",
+     "owner": "K. L. P.",
+     "has_street": true
+    },
+    {
+     "name": "HOLISTIC HARMONY COACHING LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Beauty & wellness",
+     "owner": "A. D. F.",
+     "has_street": true
+    },
+    {
+     "name": "25331 JEANS RD LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-16",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "S. D.",
+     "has_street": true
+    },
+    {
+     "name": "D2 TRUCKING LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-17",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Auto & transport",
+     "owner": "J. G.",
+     "has_street": true
+    },
+    {
+     "name": "WRENFORD LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Veneta",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "M. K.",
+     "has_street": true
+    }
+   ]
+  },
+  "Cheshire": {
+   "total": 6,
+   "cats": [
+    [
+     "Other / unclear",
+     3
+    ],
+    [
+     "Tech & media",
+     1
+    ],
+    [
+     "Home & yard services",
+     1
+    ],
+    [
+     "Retail & goods",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     4
+    ],
+    [
+     "Assumed Business Name",
+     2
+    ]
+   ],
+   "sample": [
+    {
+     "name": "WILD CURRENT VENTURES LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-04",
+     "city": "Cheshire",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "E. R.",
+     "has_street": true
+    },
+    {
+     "name": "3RD SPACE IN THE WOODS",
+     "type": "Assumed Business Name",
+     "date": "2026-11-09",
+     "city": "Cheshire",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "L. J. K.",
+     "has_street": true
+    },
+    {
+     "name": "ARC MEDIA, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-09",
+     "city": "Cheshire",
+     "state": "OR",
+     "cat": "Tech & media",
+     "owner": "A. L. R.",
+     "has_street": true
+    },
+    {
+     "name": "BRUNS FAMILY TREE CARE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-19",
+     "city": "Cheshire",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "M. B.",
+     "has_street": true
+    },
+    {
+     "name": "IRONGROUND DIRTWORX LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-19",
+     "city": "Cheshire",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "X. R.",
+     "has_street": true
+    },
+    {
+     "name": "FIDDLE FERN FARM, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Cheshire",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "L. L. S.",
+     "has_street": true
+    }
+   ]
+  },
+  "Oakridge": {
+   "total": 5,
+   "cats": [
+    [
+     "Other / unclear",
+     2
+    ],
+    [
+     "Auto & transport",
+     1
+    ],
+    [
+     "Consulting & professional",
+     1
+    ],
+    [
+     "Real estate & property",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     4
+    ],
+    [
+     "Assumed Business Name",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "PRECISION AUTO INSPECT LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-05",
+     "city": "Oakridge",
+     "state": "OR",
+     "cat": "Auto & transport",
+     "owner": "J. C.",
+     "has_street": true
+    },
+    {
+     "name": "TEARABLE DONUTS",
+     "type": "Assumed Business Name",
+     "date": "2026-11-09",
+     "city": "Oakridge",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "M. R. W.",
+     "has_street": true
+    },
+    {
+     "name": "OAKRIDGE ENTERPRISES LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Oakridge",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "J. K. B.",
+     "has_street": true
+    },
+    {
+     "name": "ROUGHCUT SAFETY & COMPLIANCE CONSULTING, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-25",
+     "city": "Oakridge",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "P. L. H.",
+     "has_street": true
+    },
+    {
+     "name": "CASCADE PROPERTIES LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Oakridge",
+     "state": "OR",
+     "cat": "Real estate & property",
+     "owner": "L. R.",
+     "has_street": true
+    }
+   ]
+  },
+  "Pleasant Hill": {
+   "total": 5,
+   "cats": [
+    [
+     "Other / unclear",
+     4
+    ],
+    [
+     "Health care",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Assumed Business Name",
+     3
+    ],
+    [
+     "Domestic Limited Liability Company",
+     2
+    ]
+   ],
+   "sample": [
+    {
+     "name": "GO GENERATIONS, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Pleasant Hill",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "D. G.",
+     "has_street": true
+    },
+    {
+     "name": "OREGUN LIFE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-12",
+     "city": "Pleasant Hill",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "B. I. M.",
+     "has_street": true
+    },
+    {
+     "name": "INHERENT TOUCH HEALTH, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-23",
+     "city": "Pleasant Hill",
+     "state": "OR",
+     "cat": "Health care",
+     "owner": "M. E. C.",
+     "has_street": true
+    },
+    {
+     "name": "PROCESSED BY RICHARD",
+     "type": "Assumed Business Name",
+     "date": "2026-11-23",
+     "city": "Pleasant Hill",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "R. A. W.",
+     "has_street": true
+    },
+    {
+     "name": "INHERENT TOUCH",
+     "type": "Assumed Business Name",
+     "date": "2026-11-24",
+     "city": "Pleasant Hill",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "I. T. H.",
+     "has_street": true
+    }
+   ]
+  },
+  "Westlake": {
+   "total": 4,
+   "cats": [
+    [
+     "Other / unclear",
+     3
+    ],
+    [
+     "Consulting & professional",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Assumed Business Name",
+     3
+    ],
+    [
+     "Domestic Limited Liability Company",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "ELK HILL, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-03",
+     "city": "Westlake",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "S. T. M.",
+     "has_street": true
+    },
+    {
+     "name": "LARKSTEAD READINESS GROUP",
+     "type": "Assumed Business Name",
+     "date": "2026-11-04",
+     "city": "Westlake",
+     "state": "OR",
+     "cat": "Consulting & professional",
+     "owner": "H. H. L.",
+     "has_street": true
+    },
+    {
+     "name": "SUITEPULSE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-04",
+     "city": "Westlake",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "H. H. L.",
+     "has_street": true
+    },
+    {
+     "name": "TURNPULSE",
+     "type": "Assumed Business Name",
+     "date": "2026-11-04",
+     "city": "Westlake",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "H. H. L.",
+     "has_street": true
+    }
+   ]
+  },
+  "Coburg": {
+   "total": 4,
+   "cats": [
+    [
+     "Other / unclear",
+     3
+    ],
+    [
+     "Tech & media",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     3
+    ],
+    [
+     "Assumed Business Name",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "RATSO & SONS, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-16",
+     "city": "Coburg",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "A. S.",
+     "has_street": true
+    },
+    {
+     "name": "DIG DEEP BODYWORKS LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-18",
+     "city": "Coburg",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "E. M.",
+     "has_street": true
+    },
+    {
+     "name": "THE WAY IT WAS... COBURG",
+     "type": "Assumed Business Name",
+     "date": "2026-11-23",
+     "city": "Coburg",
+     "state": "OR",
+     "cat": "Tech & media",
+     "owner": "J. R. E.",
+     "has_street": true
+    },
+    {
+     "name": "THE LG COLLECTIVE, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-30",
+     "city": "Coburg",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "L. A. G.",
+     "has_street": true
+    }
+   ]
+  },
+  "Marcola": {
+   "total": 3,
+   "cats": [
+    [
+     "Other / unclear",
+     2
+    ],
+    [
+     "Home & yard services",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Assumed Business Name",
+     2
+    ],
+    [
+     "Domestic Limited Liability Company",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "RAYMEA",
+     "type": "Assumed Business Name",
+     "date": "2026-11-02",
+     "city": "Marcola",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "R. F. M.",
+     "has_street": true
+    },
+    {
+     "name": "BLUE SKY LAWN SERVICES",
+     "type": "Assumed Business Name",
+     "date": "2026-11-04",
+     "city": "Marcola",
+     "state": "OR",
+     "cat": "Home & yard services",
+     "owner": "D. N. J.",
+     "has_street": true
+    },
+    {
+     "name": "FORGED WITH KYLE LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-12",
+     "city": "Marcola",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "K. P. H.",
+     "has_street": true
+    }
+   ]
+  },
+  "Vida": {
+   "total": 3,
+   "cats": [
+    [
+     "Beauty & wellness",
+     1
+    ],
+    [
+     "Retail & goods",
+     1
+    ],
+    [
+     "Other / unclear",
+     1
+    ]
+   ],
+   "types": [
+    [
+     "Domestic Limited Liability Company",
+     2
+    ],
+    [
+     "Domestic Business Corporation",
+     1
+    ]
+   ],
+   "sample": [
+    {
+     "name": "HAIR SENSE LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-05",
+     "city": "Vida",
+     "state": "OR",
+     "cat": "Beauty & wellness",
+     "owner": "J. J. B.",
+     "has_street": true
+    },
+    {
+     "name": "MARTIN RAPIDS FARM, LLC",
+     "type": "Domestic Limited Liability Company",
+     "date": "2026-11-05",
+     "city": "Vida",
+     "state": "OR",
+     "cat": "Retail & goods",
+     "owner": "N. D. M.",
+     "has_street": true
+    },
+    {
+     "name": "LIQUID INCORPORATED",
+     "type": "Domestic Business Corporation",
+     "date": "2026-11-17",
+     "city": "Vida",
+     "state": "OR",
+     "cat": "Other / unclear",
+     "owner": "A. J. K.",
+     "has_street": true
+    }
+   ]
+  }
+ }
+}

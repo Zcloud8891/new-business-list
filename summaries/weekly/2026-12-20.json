@@ -1,0 +1,297 @@
+{
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "built": "2026-12-22",
+ "source_rows": 5690,
+ "duplicates_merged": 6,
+ "towing_removed": 2,
+ "lane": {
+  "cities": [
+   [
+    "Eugene",
+    60
+   ],
+   [
+    "Springfield",
+    26
+   ],
+   [
+    "Junction City",
+    6
+   ],
+   [
+    "Pleasant Hill",
+    5
+   ],
+   [
+    "Cottage Grove",
+    4
+   ],
+   [
+    "Florence",
+    2
+   ],
+   [
+    "Oakridge",
+    2
+   ],
+   [
+    "Veneta",
+    2
+   ],
+   [
+    "Lowell",
+    1
+   ],
+   [
+    "Dexter",
+    1
+   ],
+   [
+    "Mckenzie Bridge",
+    1
+   ],
+   [
+    "Creswell",
+    1
+   ],
+   [
+    "Cheshire",
+    1
+   ],
+   [
+    "Mapleton",
+    1
+   ],
+   [
+    "Coburg",
+    1
+   ],
+   [
+    "Fall Creek",
+    1
+   ],
+   [
+    "Dorena",
+    1
+   ]
+  ],
+  "total": 116,
+  "cats": [
+   [
+    "Other / unclear",
+    69
+   ],
+   [
+    "Real estate & property",
+    12
+   ],
+   [
+    "Tech & media",
+    7
+   ],
+   [
+    "Consulting & professional",
+    6
+   ],
+   [
+    "Home & yard services",
+    5
+   ],
+   [
+    "Construction & trades",
+    4
+   ],
+   [
+    "Nonprofit, church & community",
+    3
+   ],
+   [
+    "Retail & goods",
+    2
+   ],
+   [
+    "Beauty & wellness",
+    2
+   ],
+   [
+    "Health care",
+    2
+   ],
+   [
+    "Auto & transport",
+    2
+   ],
+   [
+    "Education & childcare",
+    1
+   ],
+   [
+    "Food & drink",
+    1
+   ]
+  ],
+  "flags": {
+   "out_of_state": 0,
+   "agent_address_as_main": 0,
+   "holding_like": 11,
+   "storefront_likely": 5
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    80
+   ],
+   [
+    "Assumed Business Name",
+    32
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    2
+   ],
+   [
+    "Domestic Business Corporation",
+    1
+   ],
+   [
+    "Reserved Name",
+    1
+   ]
+  ],
+  "sample": [
+   {
+    "name": "NOCTURNAL NAIL LAB LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "ZAPELL LANDSCAPING LLC",
+    "cat": "Home & yard services"
+   },
+   {
+    "name": "BK LAND SURVEYING, LLC",
+    "cat": "Real estate & property"
+   },
+   {
+    "name": "GREAT FRUIT MEDIA LLC",
+    "cat": "Tech & media"
+   },
+   {
+    "name": "LAKEHOUSE CANINE GROUP LLC",
+    "cat": "Consulting & professional"
+   }
+  ]
+ },
+ "oregon": {
+  "or_address": 1739,
+  "total": 2051,
+  "cats": [
+   [
+    "Other / unclear",
+    1081
+   ],
+   [
+    "Consulting & professional",
+    233
+   ],
+   [
+    "Real estate & property",
+    136
+   ],
+   [
+    "Tech & media",
+    127
+   ],
+   [
+    "Construction & trades",
+    109
+   ],
+   [
+    "Health care",
+    71
+   ],
+   [
+    "Retail & goods",
+    59
+   ],
+   [
+    "Home & yard services",
+    53
+   ],
+   [
+    "Auto & transport",
+    46
+   ],
+   [
+    "Beauty & wellness",
+    45
+   ],
+   [
+    "Nonprofit, church & community",
+    45
+   ],
+   [
+    "Food & drink",
+    34
+   ],
+   [
+    "Education & childcare",
+    12
+   ]
+  ],
+  "flags": {
+   "out_of_state": 312,
+   "agent_address_as_main": 159,
+   "holding_like": 180,
+   "storefront_likely": 67
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    1215
+   ],
+   [
+    "Assumed Business Name",
+    444
+   ],
+   [
+    "Foreign Limited Liability Company",
+    170
+   ],
+   [
+    "Foreign Business Corporation",
+    93
+   ],
+   [
+    "Domestic Business Corporation",
+    58
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    40
+   ]
+  ],
+  "sample": [
+   {
+    "name": "HARRISBURG COUNTRY STORE LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "SCOUT VETERINARY SERVICES, LLC",
+    "cat": "Consulting & professional"
+   },
+   {
+    "name": "DE ANZA SPA LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "CROSSROADS COFFEE LLC",
+    "cat": "Food & drink"
+   },
+   {
+    "name": "CLINIC PRO INC",
+    "cat": "Health care"
+   }
+  ]
+ }
+}
