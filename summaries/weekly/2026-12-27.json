@@ -1,0 +1,261 @@
+{
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "built": "2026-12-29",
+ "source_rows": 3532,
+ "duplicates_merged": 2,
+ "towing_removed": 0,
+ "lane": {
+  "cities": [
+   [
+    "Eugene",
+    41
+   ],
+   [
+    "Springfield",
+    15
+   ],
+   [
+    "Florence",
+    5
+   ],
+   [
+    "Junction City",
+    4
+   ],
+   [
+    "Cottage Grove",
+    4
+   ],
+   [
+    "Cheshire",
+    2
+   ],
+   [
+    "Creswell",
+    2
+   ],
+   [
+    "Pleasant Hill",
+    1
+   ],
+   [
+    "Westfir",
+    1
+   ],
+   [
+    "Fall Creek",
+    1
+   ],
+   [
+    "Veneta",
+    1
+   ]
+  ],
+  "total": 77,
+  "cats": [
+   [
+    "Other / unclear",
+    39
+   ],
+   [
+    "Real estate & property",
+    10
+   ],
+   [
+    "Consulting & professional",
+    5
+   ],
+   [
+    "Retail & goods",
+    4
+   ],
+   [
+    "Tech & media",
+    4
+   ],
+   [
+    "Nonprofit, church & community",
+    3
+   ],
+   [
+    "Health care",
+    3
+   ],
+   [
+    "Construction & trades",
+    3
+   ],
+   [
+    "Home & yard services",
+    2
+   ],
+   [
+    "Beauty & wellness",
+    2
+   ],
+   [
+    "Auto & transport",
+    2
+   ]
+  ],
+  "flags": {
+   "out_of_state": 0,
+   "agent_address_as_main": 0,
+   "holding_like": 11,
+   "storefront_likely": 0
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    47
+   ],
+   [
+    "Assumed Business Name",
+    27
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    2
+   ],
+   [
+    "Domestic Business Corporation",
+    1
+   ]
+  ],
+  "sample": [
+   {
+    "name": "NORTHSTAR ROOFING LLC",
+    "cat": "Construction & trades"
+   },
+   {
+    "name": "CHAPPELL BOOKKEEPING AND ACCOUNTING LLC",
+    "cat": "Consulting & professional"
+   },
+   {
+    "name": "RAINBOW ACRES COMMUNITY FARM LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "SWALLOWTAIL LANDSCAPE DESIGN LLC",
+    "cat": "Home & yard services"
+   },
+   {
+    "name": "EUGENE CARE HOMES WAVERLY LLC",
+    "cat": "Health care"
+   }
+  ]
+ },
+ "oregon": {
+  "or_address": 1088,
+  "total": 1281,
+  "cats": [
+   [
+    "Other / unclear",
+    660
+   ],
+   [
+    "Consulting & professional",
+    165
+   ],
+   [
+    "Real estate & property",
+    83
+   ],
+   [
+    "Tech & media",
+    77
+   ],
+   [
+    "Construction & trades",
+    54
+   ],
+   [
+    "Retail & goods",
+    48
+   ],
+   [
+    "Health care",
+    41
+   ],
+   [
+    "Nonprofit, church & community",
+    37
+   ],
+   [
+    "Auto & transport",
+    30
+   ],
+   [
+    "Beauty & wellness",
+    29
+   ],
+   [
+    "Home & yard services",
+    26
+   ],
+   [
+    "Food & drink",
+    23
+   ],
+   [
+    "Education & childcare",
+    8
+   ]
+  ],
+  "flags": {
+   "out_of_state": 192,
+   "agent_address_as_main": 92,
+   "holding_like": 114,
+   "storefront_likely": 39
+  },
+  "types": [
+   [
+    "Domestic Limited Liability Company",
+    761
+   ],
+   [
+    "Assumed Business Name",
+    288
+   ],
+   [
+    "Foreign Limited Liability Company",
+    101
+   ],
+   [
+    "Foreign Business Corporation",
+    60
+   ],
+   [
+    "Domestic Nonprofit Corporation",
+    32
+   ],
+   [
+    "Domestic Business Corporation",
+    30
+   ]
+  ],
+  "sample": [
+   {
+    "name": "THE SHOP KBBM LLC",
+    "cat": "Retail & goods"
+   },
+   {
+    "name": "TRIBAL YOGA LLC",
+    "cat": "Beauty & wellness"
+   },
+   {
+    "name": "SUNNY DAYS DAYCARE LLC",
+    "cat": "Education & childcare"
+   },
+   {
+    "name": "CLOUD CAFE LLC",
+    "cat": "Food & drink"
+   },
+   {
+    "name": "WILDFLOWER FAMILY CHIROPRACTIC LLC",
+    "cat": "Health care"
+   }
+  ]
+ }
+}
